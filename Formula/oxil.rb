@@ -1,8 +1,8 @@
 class Oxil < Formula
   desc "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon"
   homepage "https://github.com/zach0028/oxil"
-  url "https://github.com/zach0028/oxil/releases/download/v0.1.1/oxil-v0.1.1-macos-arm64.tar.gz"
-  sha256 "075b0f00dc76fea40dc3ae00be4deecfe556e6649288f2df0ed6c7bb6e4e644f"
+  url "https://github.com/zach0028/oxil/releases/download/v0.1.2/oxil-v0.1.2-macos-arm64.tar.gz"
+  sha256 "f221770400cc73b2b999fa12c416d44d02c6add4793c1921eec9dcc8941645f5"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -16,9 +16,9 @@ class Oxil < Formula
 
   def caveats
     <<~EOS
-      Verify your Mac and download a supported Qwen4 MLX checkpoint:
+      Inspect your Mac's RAM tier and pick a matched profile (32-36 GB, 24 GB, 48 GB+):
         oxil doctor
-        oxil models pull swift-qwen4 && oxil models pull dflash2
+        oxil setup
         oxil start && oxil bench --markdown
 
       Share your Apple Silicon benchmark card in GitHub Discussions:
