@@ -1,8 +1,8 @@
 class Oxil < Formula
   desc "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon"
   homepage "https://github.com/zach0028/oxil"
-  url "https://github.com/zach0028/oxil/releases/download/v0.1.2/oxil-v0.1.2-macos-arm64.tar.gz"
-  sha256 "f221770400cc73b2b999fa12c416d44d02c6add4793c1921eec9dcc8941645f5"
+  url "https://github.com/zach0028/oxil/releases/download/v0.1.3/oxil-v0.1.3-macos-arm64.tar.gz"
+  sha256 "781300f3ed3e946c18c035a6c40141e912bd51e5b37e079a4b424983c873a4c5"
   license "Apache-2.0"
 
   depends_on arch: :arm64
