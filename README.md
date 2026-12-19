@@ -1,6 +1,6 @@
 # Homebrew Tap for OXIL
 
-Official Homebrew tap for [OXIL](https://github.com/zach0028/oxil) — low-level Rust + custom Metal LLM/VLM inference engine and coding-agent launcher for Apple Silicon.
+Official Homebrew tap for [OXIL](https://oxil.dev) ([GitHub](https://github.com/zach0028/oxil) · [Benchmarks](https://oxil.dev/benchmarks) · [Mac Compatibility](https://oxil.dev/compatibility)) - Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon.
 
 ## Install
 
