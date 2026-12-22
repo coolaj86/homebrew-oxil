@@ -1,8 +1,8 @@
 class Oxil < Formula
   desc "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon"
   homepage "https://oxil.dev"
-  url "https://github.com/zach0028/oxil/releases/download/v0.2.1/oxil-v0.2.1-macos-arm64.tar.gz"
-  sha256 "5ba5ddf67be13beb0a874aa7e7724d563bea6ef509f47b89ff2542c8cc788db4"
+  url "https://github.com/zach0028/oxil/releases/download/v0.2.2/oxil-v0.2.2-macos-arm64.tar.gz"
+  sha256 "cf574640c65790aecee1abbb406817ef768683e2ee2f2359fa49a234f7cfe91b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -16,6 +16,8 @@ class Oxil < Formula
 
   def caveats
     <<~EOS
+      Note: Prebuilt binaries require Homebrew mlx >= 0.33.0 (`brew upgrade mlx`).
+
       Inspect your Mac's RAM tier and pick a matched profile (8 GB to 512 GB):
         oxil doctor
         oxil setup
