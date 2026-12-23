@@ -1,8 +1,8 @@
 class Oxil < Formula
   desc "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon"
   homepage "https://oxil.dev"
-  url "https://github.com/zach0028/oxil/releases/download/v0.2.4/oxil-v0.2.4-macos-arm64.tar.gz"
-  sha256 "3b90f4070a7a5ab9099114cfa1f17f8198c23249f92544caddfcba685d5f8894"
+  url "https://github.com/zach0028/oxil/releases/download/v0.2.5/oxil-v0.2.5-macos-arm64.tar.gz"
+  sha256 "631a4c5e7673296395d3e9adc384df2deda9ed168b35a4f87640d142ff08bfd9"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -21,6 +21,7 @@ class Oxil < Formula
       Inspect your Mac's RAM tier and pick a matched profile (8 GB to 512 GB):
         oxil doctor
         oxil setup
+        oxil models pull mistral5-lite   # 32 GB+ (26.0 GB FITQ 95B + Vision FP8 & Audio, 0 swap)
         oxil models pull mistral5-q2.5   # 48 GB+ (34.9 GiB FITQ 95B, 0 swap)
         oxil models pull glimmer-1.5     # 24 GB+ (Meta Muse Glimmer 1.5 30B + DFlash2)
         oxil models pull qwen3-4b        # 8-18 GB MacBook Air (2.8 GiB, zero libmlx)
